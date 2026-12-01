@@ -5,6 +5,9 @@
 <img width="959" height="533" alt="image" src="https://github.com/user-attachments/assets/f82ba38f-3a57-4d40-a1bd-74dfabbaa755" />
 <img width="959" height="538" alt="image" src="https://github.com/user-attachments/assets/aabea774-0fc3-47f5-bbf0-10e9528fa8bb" />
 
+<img width="956" height="536" alt="image" src="https://github.com/user-attachments/assets/e9aa1937-084d-416e-96e1-70a482cb3106" />
+<img width="956" height="530" alt="image" src="https://github.com/user-attachments/assets/d35cc313-0260-4daf-b36b-38db424919e7" />
+<img width="950" height="532" alt="image" src="https://github.com/user-attachments/assets/cd015025-fc77-43bb-9820-d2650e0221df" />
 
 ## High noise
 
